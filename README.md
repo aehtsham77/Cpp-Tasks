@@ -1,24 +1,36 @@
 # C++ Practice & Progress
 
-This repository contains my ongoing C++ programming practice, including coding tasks, exercises, and practical implementations.
+A structured collection of C++ programming tasks, exercises, and implementations focused on strengthening programming fundamentals and developing problem-solving skills.
 
-The primary focus is to strengthen programming fundamentals, develop logical thinking, understand core programming concepts, and improve problem-solving abilities through consistent hands-on practice.
+This repository serves as a record of continuous learning, practical implementation, and technical progress in C++.
 
-## Learning Focus
-- C++ Programming Fundamentals
-- Object-Oriented Programming (OOP)
-- Classes, Objects, and Inheritance
-- Functions and Memory Management
-- Pointers and References
-- Problem Solving and Logic Building
-- Writing clean, readable, and efficient code
+## Objectives
+- Strengthen C++ fundamentals and syntax.
+- Develop object-oriented programming concepts.
+- Improve logical thinking and problem-solving.
+- Practice data structures and algorithms.
+- Maintain a consistent record of completed tasks.
 
-## Progress & Development
+## Repository Structure
+```text
+Cpp/
+├── Basics/
+├── Conditional-Statements/
+├── Loops/
+├── Functions/
+├── Arrays/
+├── Pointers/
+├── Object-Oriented-Programming/
+└── README.md
+```
 
-Each task represents a practical implementation of concepts learned along the way. This repository also serves as a personal record of progress, allowing me to revisit previous implementations, evaluate improvements, and track my development over time.
+## Progress Tracking
 
-## Objective
+Tasks are added and organized as concepts are learned and implemented. Each commit represents a step in the learning process.
 
-To build a strong foundation in C++, improve programming proficiency, and develop the analytical and problem-solving skills required for more advanced areas of software development.
+## Language
+- C++
 
-**Learn. Implement. Analyze. Improve.**
+## Purpose
+
+Learn by building, practice through implementation, and measure progress through consistency.
